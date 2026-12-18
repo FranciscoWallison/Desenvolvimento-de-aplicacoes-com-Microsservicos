@@ -13,7 +13,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.29.0",
     "@mozilla/readability": "0.6.0",
-    "linkedom": "0.18.11",
+    "linkedom": "0.18.15",
     "playwright-core": "1.60.0",
     "turndown": "7.2.0",
     "zod": "3.25.76"
